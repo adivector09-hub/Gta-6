@@ -1,0 +1,6 @@
+{
+  "name": "Vice Horizon",
+  "description": "Open-world coastal neon driving and action game with dynamic police chases, drift physics, missions, day-night cycle, and custom supercars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

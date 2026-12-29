@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Vice Horizon</string>
+    <string name="tagline">OPEN WORLD COASTAL ACTION</string>
+    <string name="play_now">PLAY</string>
+    <string name="continue_game">RESUME</string>
+    <string name="new_session">FREE ROAM</string>
+    <string name="start_mission">MISSION</string>
+    <string name="garage_title">VICE GARAGE</string>
+    <string name="pause_title">PAUSED</string>
+    <string name="busted_title">BUSTED</string>
+    <string name="wasted_title">WASTED</string>
+    <string name="mission_complete">MISSION PASSED</string>
+    <string name="mission_failed">MISSION FAILED</string>
+    <string name="respawn_button">RESPAWN</string>
+    <string name="retry_button">RETRY</string>
+    <string name="exit_to_menu">MAIN MENU</string>
+    <string name="btn_gas">GAS</string>
+    <string name="btn_brake">BRK</string>
+    <string name="btn_drift">DRIFT</string>
+    <string name="btn_nitro">NOS</string>
+    <string name="btn_fire">FIRE</string>
+    <string name="btn_sprint">RUN</string>
+    <string name="btn_dash">DASH</string>
+    <string name="btn_enter">ENTER</string>
+    <string name="btn_exit">EXIT</string>
+    <string name="cd_minimap">City radar minimap</string>
+    <string name="cd_garage">Open Vice Garage</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_audio_toggle">Toggle sound</string>
+    <string name="cd_time_toggle">Cycle time of day</string>
+    <string name="cd_mission">Start next mission</string>
+    <string name="cd_hero_art">Neon coastal city boulevard at sunset with convertible supercar</string>
+</resources>
